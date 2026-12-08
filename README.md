@@ -1,6 +1,6 @@
 # Toddler Toybox TV
 
-A solo, 100% offline, zero-permission, ad-free Android TV play app designed for toddlers (ages 2–4). Built with Kotlin, Jetpack Compose Canvas, a procedural PCM audio synthesizer, and 21 `ffmpeg`-optimized real animal/bird/nature/cartoon recordings (`1.1 MB` R8 release APK).
+A solo, 100% offline, zero-permission, ad-free Android TV, Phone, and Tablet play app (`com.trishud.toybox`) designed for toddlers (ages 2–4). Built with Kotlin, Jetpack Compose Canvas, a procedural PCM audio synthesizer, and 21 `ffmpeg`-optimized real animal/bird/nature/cartoon recordings (`1.1 MB` R8 release APK).
 
 ## 24 Built-In Toddler Games (6×4 Single-Screen TV Grid)
 1. **Balloons** — Floating smiling balloons & golden stars that pop into confetti and surprise stickers.
@@ -39,4 +39,6 @@ A solo, 100% offline, zero-permission, ad-free Android TV play app designed for 
 ## Documentation
 - [docs/DESIGN.md](docs/DESIGN.md) — Product design, 24 play modes, Demo Mode, and remote controls.
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — Module layout, 60fps Compose Canvas loop, hybrid PCM + real MP3 audio engine, and performance optimizations.
-- [docs/BUILD_AND_DEPLOY.md](docs/BUILD_AND_DEPLOY.md) — Building R8 release APKs, ART AOT compilation, and sideloading to Android TVs via ADB.
+- [docs/BUILD_AND_DEPLOY.md](docs/BUILD_AND_DEPLOY.md) — Building R8 release APKs/AABs, ART AOT compilation, and sideloading to Android TVs via ADB.
+- [docs/STORE_RELEASE.md](docs/STORE_RELEASE.md) — Google Play release metadata and live IARC Global Rating ID (`79886c11-47f7-8090-8a50-3fd52bdb7f91`).
+- [PRIVACY.md](PRIVACY.md) — Privacy policy (Google Play Families Policy & COPPA compliance).
